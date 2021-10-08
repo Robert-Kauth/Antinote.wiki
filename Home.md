@@ -5,7 +5,7 @@ Welcome to the evernote_clone wiki!
 
 ## [User Stories](https://github.com/Robert-Kauth/evernote_clone/wiki/User-Stories)
 
-## [Database Schema]()
+## [Database Schema](https://github.com/Robert-Kauth/evernote_clone/wiki/Database-Schema)
 
 ## [API Documentation]()
 
