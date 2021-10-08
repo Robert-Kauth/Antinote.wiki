@@ -3,7 +3,7 @@ Welcome to the evernote_clone wiki!
 
 ## [MVP Feature List](https://github.com/Robert-Kauth/evernote_clone/wiki/MVP-Feature-List)
 
-## [User Stories]()
+## [User Stories](https://github.com/Robert-Kauth/evernote_clone/wiki/User-Stories)
 
 ## [Database Schema]()
 
