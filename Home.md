@@ -1,7 +1,7 @@
 Welcome to the evernote_clone wiki!
 # Evernote Clone
 
-## [Feature List]()
+## [MVP Feature List](https://github.com/Robert-Kauth/evernote_clone/wiki/MVP-Feature-List)
 
 ## [User Stories]()
 
