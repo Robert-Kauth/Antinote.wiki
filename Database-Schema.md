@@ -1,1 +1,1 @@
-1
+![Antinote Database Schema](https://dbdiagram.io/d/6161c1ad940c4c4eec8d3060)
