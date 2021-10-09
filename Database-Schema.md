@@ -1,1 +1,1 @@
-![Antinote Database Schema]('https://dbdiagram.io/embed/6161c1ad940c4c4eec8d3060')
+![Antinote Database Schema](https://dbdiagram.io/embed/6161c1ad940c4c4eec8d3060)![Antinote Database Schema]('https://dbdiagram.io/embed/6161c1ad940c4c4eec8d3060')
