@@ -7,6 +7,6 @@ Welcome to the evernote_clone wiki!
 
 ## [Database Schema](https://github.com/Robert-Kauth/evernote_clone/wiki/Database-Schema)
 
-## [Antinote Documentation]()
+## [Antinote Documentation](https://github.com/Robert-Kauth/Antinote/wiki/Antinote-Documentation)
 
 ## [Frontend Routes]()
