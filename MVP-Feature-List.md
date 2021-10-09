@@ -1,7 +1,7 @@
 1. Notes
 2. Notebooks
 3. Search Notebooks
--**Bonus:** Tags
--**Bonus:** Rich-text editing
--**Bonus:** Reminders
--**Bonus:** Auto save
+4. **Bonus:** Tags
+5. **Bonus:** Rich-text editing
+6. **Bonus:** Reminders
+7. **Bonus:** Auto save
