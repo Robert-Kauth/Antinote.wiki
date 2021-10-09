@@ -1,5 +1,5 @@
 Welcome to the evernote_clone wiki!
-# Evernote Clone
+# Antinote- the antidote for notes (an Evernote clone).
 
 ## [MVP Feature List](https://github.com/Robert-Kauth/evernote_clone/wiki/MVP-Feature-List)
 
@@ -7,6 +7,6 @@ Welcome to the evernote_clone wiki!
 
 ## [Database Schema](https://github.com/Robert-Kauth/evernote_clone/wiki/Database-Schema)
 
-## [API Documentation](https://github.com/Robert-Kauth/evernote_clone/wiki/API-Documentation)
+## [Antinote Documentation]()
 
 ## [Frontend Routes]()
