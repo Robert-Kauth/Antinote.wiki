@@ -1,1 +1,1 @@
-<iframe width="560" height="315" src='https://dbdiagram.io/embed/6161c1ad940c4c4eec8d3060'> </iframe>
+![Antinote Database Schema]('https://dbdiagram.io/embed/6161c1ad940c4c4eec8d3060')
