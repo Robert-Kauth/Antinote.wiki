@@ -1,1 +1,1 @@
-![Antinote Database Schema](https://antinote.s3.us-west-1.amazonaws.com/Antinote-db-schema-updated.png)
+![Antinote Database Schema](https://antinote.s3.us-west-1.amazonaws.com/Antinote-db-schema.png)
