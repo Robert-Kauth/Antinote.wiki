@@ -5,6 +5,6 @@ Welcome to the Antinote wiki!
 
 ## [User Stories](https://github.com/Robert-Kauth/evernote_clone/wiki/User-Stories)
 
-## [Database Schema](https://github.com/Robert-Kauth/evernote_clone/wiki/Database-Schema)
+## [Database Schema and Wireframes](https://github.com/Robert-Kauth/Antinote/wiki/Database-Schema-and-wireframe)
 
 ## [Antinote Documentation](https://github.com/Robert-Kauth/Antinote/wiki/Antinote-Documentation)
